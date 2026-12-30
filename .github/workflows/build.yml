@@ -27,7 +27,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: burgundy-talk-rn
-        run: npm install
+        run: npm install && npx expo install expo-asset
 
       - name: Expo prebuild
         working-directory: burgundy-talk-rn
