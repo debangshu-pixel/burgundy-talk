@@ -33,11 +33,11 @@ jobs:
         working-directory: burgundy-talk-rn
         run: npx expo prebuild --platform android
 
-      - name: Build debug APK
-        run: cd burgundy-talk-rn/android && ./gradlew assembleDebug
+      - name: Build release APK
+        run: cd burgundy-talk-rn/android && ./gradlew assembleRelease
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: app-release.apk
-          path: burgundy-talk-rn/android/app/build/outputs/apk/debug/*.apk
+          path: burgundy-talk-rn/android/app/build/outputs/apk/release/*.apk
